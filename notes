@@ -1,0 +1,27 @@
+project/
+│
+├── app/
+│   ├── main.py              # FastAPI entry
+│   ├── routes.py            # API routes
+│
+├── core/
+│   ├── rag.py               # retrieval logic
+│   ├── embeddings.py        # embedding model
+│   ├── llm.py               # LLM calls
+│
+├── services/
+│   ├── note_service.py      # add/query notes
+│
+├── db/
+│   ├── chroma_db.py         # vector DB setup
+│
+├── models/
+│   ├── schemas.py           # request/response models
+│
+├── ui/
+│   ├── app.py               # Streamlit UI
+│
+├── data/
+│   ├── notes/               # raw notes storage
+│
+└── requirements.txt
